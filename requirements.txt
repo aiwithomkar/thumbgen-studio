@@ -1,0 +1,19 @@
+# Scraping (all free)
+scrapetube
+yt-dlp
+youtube-transcript-api
+requests
+
+# Image Processing
+Pillow
+
+# AI
+openai
+google-genai
+
+# Backend
+fastapi
+uvicorn[standard]
+python-dotenv
+python-multipart
+mcp[cli]>=1.2.0
