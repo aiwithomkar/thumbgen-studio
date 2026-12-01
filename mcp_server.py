@@ -12,7 +12,7 @@ from typing import Any
 try:
     from mcp.server.fastmcp import FastMCP
 except ImportError as exc:  # pragma: no cover - import guard for local setup
-    print("Install MCP support with: pip install 'mcp[cli]'", file=sys.stderr)
+    print("Install the supported MCP SDK with: pip install -r requirements.txt", file=sys.stderr)
     raise SystemExit(1) from exc
 
 from backend.config import DATA_DIR

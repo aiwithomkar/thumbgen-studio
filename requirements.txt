@@ -16,4 +16,4 @@ fastapi
 uvicorn[standard]
 python-dotenv
 python-multipart
-mcp[cli]>=1.2.0
+mcp[cli]>=1.12,<2
